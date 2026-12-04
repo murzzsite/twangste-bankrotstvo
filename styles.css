@@ -206,6 +206,8 @@ section{scroll-margin-top:80px}
   .hero{padding:36px 0 56px}
   .hero__lead{font-size:17px}
   .hero__cta .btn{width:100%}
+  .hero__facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;font-size:13px;line-height:1.35;margin-top:32px}
+  .hero__facts b{font-size:19px;margin-bottom:2px}
   .ledger{padding:20px 18px;transform:none}
   .ledger::before{inset:8px -6px -8px 6px}
   .ledger__rows li{font-size:15px}
